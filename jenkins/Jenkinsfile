@@ -26,5 +26,10 @@ pipeline {
                 echo 'Job Complete!'
             }
         }
+        stage('Complete zwei') {
+            steps {
+                echo 'Job 2 Complete!'
+            }
+        }
     }
 }
